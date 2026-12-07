@@ -22,6 +22,10 @@ I’m Sobhan Amiri, a full-stack developer and CEO of Sushyant with 8 years of h
 
 </div>
 
+## Selected project · نمونه‌کار · مشروع مختار
+
+- [Housh SEO · هوش سئو](https://github.com/amirisobhan/housh-seo) — WordPress SEO intelligence and publishing automation.
+
 ## Contact · تماس · التواصل
 
 [Portfolio / وب‌سایت / الموقع الشخصي](https://sobhanamiri.ir/) · [Email / ایمیل / البريد الإلكتروني](mailto:amirisobhan370@gmail.com)
